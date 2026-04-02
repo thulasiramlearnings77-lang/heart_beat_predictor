@@ -1,0 +1,13 @@
+patient_name,prediction,probability,risk_level
+Alice Johnson,0,0.07324640063131975,Low
+Mark Williams,1,0.9996923873451554,High
+John Williams,1,0.9998105247133175,High
+Betty Ramirez,1,0.8321789524567259,High
+Mary Williams,0,0.4879995399861307,Medium
+Robert Moore,1,0.6779825856268406,High
+Anthony Martinez,1,0.9964066857061753,High
+Barbara Miller,1,0.9743777569571966,High
+Joseph Rodriguez,1,0.8421974976122824,High
+Joseph Rodriguez,1,0.999827941621807,High
+Donald Robinson,1,0.9999929749242888,High
+Jennifer Jones,1,0.9992448556900245,High

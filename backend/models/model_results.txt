@@ -1,0 +1,17 @@
+Accuracy: 0.98
+Precision: 0.98
+Sensitivity: 1.00
+Specificity: 0.86
+ROC AUC Score: 1.00
+Confusion Matrix:
+[[ 24   4]
+ [  0 173]]Feature Importance:
+        Feature  Importance
+         smoker    5.779852
+       diabetic    4.951256
+            age    0.145895
+         weight    0.068157
+    blooddSugar    0.036035
+  bloodPressure    0.000484
+      alcoholic   -0.054968
+chronic_disease   -0.093829

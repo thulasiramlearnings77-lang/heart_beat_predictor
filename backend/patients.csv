@@ -1,0 +1,13 @@
+name,age,weight,blooddSugar,bloodPressure,smoker,chronic_disease,diabetic,alcoholic
+Alice Johnson,45,65.5,105.0,110.0,0,0,0,0
+Mark Williams,62,85.2,160.0,145.0,0,1,1,1
+John Williams,38,61.6,152.2,149.3,1,0,1,1
+Betty Ramirez,25,87.9,99.2,139.6,1,0,0,1
+Mary Williams,49,54.8,181.7,152.3,0,1,0,1
+Robert Moore,43,91.5,154.2,170.3,0,0,0,0
+Anthony Martinez,30,92.8,184.0,136.6,1,1,0,1
+Barbara Miller,67,63.3,192.4,155.4,0,0,0,1
+Joseph Rodriguez,65,84.4,106.4,132.7,0,0,0,1
+Joseph Rodriguez,29,60.5,193.1,171.3,1,0,1,1
+Donald Robinson,66,72.9,111.8,127.3,1,1,1,1
+Jennifer Jones,57,74.7,170.7,170.3,0,0,1,0
